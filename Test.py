@@ -1,2 +1,1 @@
-ch="Hello World"
-print(ch)
+print("Hello world")
